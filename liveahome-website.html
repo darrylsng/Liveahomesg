@@ -1,0 +1,1617 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Live A Home — Singapore property, with the full picture</title>
+  <meta name="description" content="Team listings, new launch dates with risk markers and downloadable guides, monthly property masterclasses with replays, and showflat preview registration.">
+  <meta property="og:title" content="Live A Home — Singapore property, with the full picture">
+  <meta property="og:description" content="Team listings, new launches with risk markers, monthly masterclasses and showflat preview registration.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#223643">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOSIgZmlsbD0iIzIyMzY0MyIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0MyQUI3QyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTYgMTkgMjAgN2wxNCAxMiIvPjxwYXRoIGQ9Ik0xMSAzM1YyMC41TTI5IDMzVjIwLjVNMTQgMzNsNi0xNCA2IDE0TTE2LjQgMjcuNWg3LjIiLz48L2c+PC9zdmc+Cg==" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+/* ─────────── Tokens ─────────── */
+:root {
+  --navy: #223643;
+  --navy-900: #16242e;
+  --navy-800: #1b2c37;
+  --navy-700: #2c4554;
+  --navy-line: rgba(194, 171, 124, 0.22);
+  --gold: #C2AB7C;
+  --gold-300: #d8c7a2;
+  --gold-ink: #7a6438;       /* gold for text on light grounds (AA) */
+  --ivory: #f6f2ea;
+  --paper: #fffdf9;
+  --ink: #1b2a34;
+  --ink-muted: #56636c;
+  --on-navy: #f3eee4;
+  --on-navy-muted: #b8c2c8;
+  --line: #e3dccd;
+  --risk-low: #2f6e4c;
+  --risk-mod: #8a6412;
+  --risk-high: #a63a2e;
+  --danger: #a63a2e;
+  --success: #2f6e4c;
+
+  --font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --step--1: clamp(0.84rem, 0.82rem + 0.1vw, 0.9rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.07rem);
+  --step-1: clamp(1.15rem, 1.08rem + 0.35vw, 1.35rem);
+  --step-2: clamp(1.45rem, 1.25rem + 0.9vw, 1.95rem);
+  --step-3: clamp(2rem, 1.55rem + 2vw, 3.2rem);
+  --step-4: clamp(2.6rem, 1.7rem + 4.2vw, 5.4rem);
+
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.5rem; --space-6: 2rem; --space-7: 3rem; --space-8: 4.5rem; --space-9: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+
+  --radius-sm: 6px; --radius: 12px; --radius-lg: 20px;
+  --shadow: 0 1px 2px rgba(22, 36, 46, 0.06), 0 12px 32px -16px rgba(22, 36, 46, 0.22);
+  --container: 1200px;
+  --header-h: 72px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ─────────── Base ─────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: var(--font-body); font-size: var(--step-0); line-height: 1.6;
+  color: var(--ink); background: var(--ivory); -webkit-font-smoothing: antialiased; overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.15; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; }
+[role="list"] { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+.section-ivory :focus-visible, .section-paper :focus-visible { outline-color: var(--navy); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 100; background: var(--gold); color: var(--navy); padding: .6rem 1rem; border-radius: var(--radius-sm); font-weight: 600; }
+.skip-link:focus { top: 1rem; }
+
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); }
+@media (min-width: 720px) { .container { padding-inline: 32px; } }
+
+/* ─────────── Type ─────────── */
+.display { font-family: var(--font-display); font-weight: 500; font-size: var(--step-4); line-height: 1.02; letter-spacing: -0.01em; text-wrap: balance; }
+.display em, .mission-statement em, .h2 em { font-style: italic; color: var(--gold); }
+.display-sm { font-size: var(--step-3); }
+.h2 { font-family: var(--font-display); font-weight: 500; font-size: var(--step-3); line-height: 1.08; text-wrap: balance; }
+.h3 { font-family: var(--font-body); font-weight: 600; font-size: var(--step-1); letter-spacing: -0.01em; }
+.eyebrow { font-size: var(--step--1); font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: var(--space-4); }
+.eyebrow-ink { color: var(--gold-ink); }
+.lede { font-size: var(--step-1); line-height: 1.55; color: var(--on-navy-muted); max-width: 34em; }
+.section-intro { color: var(--ink-muted); max-width: 32em; }
+.section-navy .section-intro { color: var(--on-navy-muted); }
+
+/* ─────────── Buttons ─────────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 48px; padding: .75rem 1.4rem; border-radius: 999px; border: 1px solid transparent;
+  font-weight: 600; font-size: .95rem; text-decoration: none; cursor: pointer; white-space: nowrap;
+  transition: background-color .2s, color .2s, border-color .2s, transform .2s var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn-sm { min-height: 40px; padding: .5rem 1.1rem; font-size: .88rem; }
+.btn-block { width: 100%; }
+.btn-gold { background: var(--gold); color: var(--navy-900); }
+.btn-gold:hover { background: var(--gold-300); }
+.btn-navy { background: var(--navy); color: var(--on-navy); }
+.btn-navy:hover { background: var(--navy-700); }
+.btn-ghost-light { border-color: rgba(243, 238, 228, .4); color: var(--on-navy); }
+.btn-ghost-light:hover { border-color: var(--gold); color: var(--gold); }
+.btn-outline { border-color: var(--navy); color: var(--navy); background: transparent; }
+.btn-outline:hover { background: var(--navy); color: var(--on-navy); }
+.btn-outline-gold { border-color: var(--gold); color: var(--gold); background: transparent; }
+.btn-outline-gold:hover { background: var(--gold); color: var(--navy-900); }
+.btn[disabled], .btn[aria-disabled="true"] { opacity: .5; cursor: not-allowed; pointer-events: none; }
+.btn[data-loading="true"] { opacity: .75; cursor: progress; }
+.link-arrow { font-weight: 600; text-decoration: none; display: inline-flex; gap: .35rem; align-items: center; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
+.link-arrow:hover { color: var(--gold-ink); }
+.section-navy .link-arrow:hover { color: var(--gold); }
+
+/* ─────────── Header ─────────── */
+.site-header {
+  position: fixed; inset: 0 0 auto 0; z-index: 50; color: var(--on-navy);
+  transition: background-color .3s, box-shadow .3s, backdrop-filter .3s;
+}
+.site-header.is-solid { background: rgba(22, 36, 46, .94); box-shadow: 0 1px 0 var(--navy-line); backdrop-filter: blur(10px); }
+.header-inner { height: var(--header-h); display: flex; align-items: center; gap: var(--space-5); }
+.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--on-navy); }
+.brand-mark { width: 34px; height: 34px; color: var(--gold); flex: none; }
+.brand-name { font-family: var(--font-display); font-weight: 600; font-size: 1.45rem; letter-spacing: .01em; line-height: 1; }
+.brand-sg { font-family: var(--font-body); font-size: .62rem; font-weight: 700; letter-spacing: .14em; color: var(--gold); margin-left: .35rem; vertical-align: super; }
+.primary-nav { margin-left: auto; display: none; }
+.primary-nav ul { display: flex; gap: .15rem; list-style: none; }
+.primary-nav a { display: block; padding: .5rem .7rem; font-size: .9rem; font-weight: 500; text-decoration: none; color: var(--on-navy-muted); border-radius: 999px; transition: color .2s; }
+.primary-nav a:hover, .primary-nav a[aria-current="true"] { color: var(--gold); }
+.header-cta { display: none; }
+.menu-toggle { margin-left: auto; width: 48px; height: 48px; display: grid; place-items: center; background: transparent; border: 1px solid rgba(243, 238, 228, .25); border-radius: 999px; cursor: pointer; }
+.menu-icon { width: 18px; display: grid; gap: 5px; }
+.menu-icon span { height: 1.5px; background: var(--on-navy); transition: transform .3s var(--ease); }
+.menu-toggle[aria-expanded="true"] .menu-icon span:first-child { transform: translateY(3.25px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .menu-icon span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
+.mobile-menu { background: var(--navy-900); border-top: 1px solid var(--navy-line); max-height: calc(100dvh - var(--header-h)); overflow-y: auto; padding: var(--space-4) 16px var(--space-6); }
+.mobile-menu ul { list-style: none; margin-bottom: var(--space-5); }
+.mobile-menu a:not(.btn) { display: block; padding: .9rem 0; font-family: var(--font-display); font-size: 1.6rem; text-decoration: none; border-bottom: 1px solid var(--navy-line); }
+@media (min-width: 1080px) {
+  .primary-nav { display: block; }
+  .header-cta { display: inline-flex; }
+  .menu-toggle, .mobile-menu { display: none !important; }
+}
+
+/* ─────────── Hero ─────────── */
+.hero {
+  position: relative; overflow: hidden; background: radial-gradient(120% 90% at 85% 10%, var(--navy-700) 0%, var(--navy) 45%, var(--navy-900) 100%);
+  color: var(--on-navy); padding: calc(var(--header-h) + var(--space-8)) 0 var(--space-9); min-height: min(100svh, 920px); display: flex; align-items: center;
+}
+.hero-lines { position: absolute; inset: auto 0 0 0; width: 100%; height: 70%; color: var(--gold); opacity: .22; pointer-events: none; }
+.hero-grid { position: relative; display: grid; gap: var(--space-7); align-items: end; }
+.hero-copy .display { margin-bottom: var(--space-5); max-width: 13ch; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.upnext { background: rgba(22, 36, 46, .6); border: 1px solid var(--navy-line); border-radius: var(--radius-lg); padding: var(--space-5); backdrop-filter: blur(6px); }
+.upnext-title { font-size: var(--step--1); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: var(--space-3); }
+.upnext-item { display: grid; grid-template-columns: auto 1fr; gap: var(--space-4); padding: var(--space-4) 0; border-top: 1px solid var(--navy-line); text-decoration: none; }
+.upnext-item:hover .upnext-name { color: var(--gold); }
+.upnext-date { width: 58px; text-align: center; border: 1px solid var(--navy-line); border-radius: var(--radius); padding: .35rem 0; line-height: 1.1; }
+.upnext-date b { display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 600; color: var(--gold); }
+.upnext-date span { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--on-navy-muted); }
+.upnext-kind { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--on-navy-muted); }
+.upnext-name { font-weight: 600; font-size: 1.05rem; transition: color .2s; }
+.upnext-meta { font-size: .88rem; color: var(--on-navy-muted); }
+.upnext-empty { color: var(--on-navy-muted); font-size: .9rem; }
+@media (min-width: 900px) { .hero-grid { grid-template-columns: 1.35fr 1fr; gap: var(--space-8); } }
+
+/* ─────────── Sections ─────────── */
+.section { padding: var(--space-9) 0; }
+.section-ivory { background: var(--ivory); }
+.section-paper { background: var(--paper); }
+.section-navy { background: var(--navy); color: var(--on-navy); }
+.section-head { display: grid; gap: var(--space-4); margin-bottom: var(--space-7); }
+.section-head .h2 { max-width: 18ch; }
+@media (min-width: 900px) { .section-head.split { grid-template-columns: 1.3fr 1fr; align-items: end; gap: var(--space-7); } }
+.notice { padding: var(--space-4); border: 1px dashed var(--line); border-radius: var(--radius); color: var(--ink-muted); }
+
+.tag-sample { display: inline-block; font-family: var(--font-body); line-height: 1.4; font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: .2rem .5rem; border-radius: 999px; background: rgba(194, 171, 124, .2); color: var(--gold-ink); vertical-align: middle; }
+.section-ivory .tag-sample, .section-paper .tag-sample { color: #5f4b28; }
+.section-navy .tag-sample, .hero .tag-sample { color: var(--gold); background: rgba(194, 171, 124, .14); }
+
+/* ─────────── Chips / filters ─────────── */
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); margin-bottom: var(--space-6); }
+.chip-group { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.chip { min-height: 40px; padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); font-size: .88rem; font-weight: 500; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+.chip:hover { border-color: var(--navy); }
+.chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+
+/* ─────────── Listings ─────────── */
+.listing-grid { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.listing { background: var(--paper); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: transform .35s var(--ease), box-shadow .35s; }
+.listing:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(22,36,46,.06), 0 22px 44px -18px rgba(22,36,46,.3); }
+.listing-media { position: relative; aspect-ratio: 4 / 3; background: linear-gradient(150deg, var(--navy-700), var(--navy-900)); color: var(--gold); display: grid; place-items: center; }
+.listing-media img { width: 100%; height: 100%; object-fit: cover; }
+.listing-media svg { width: 34%; opacity: .55; }
+.listing-media .ph-label { position: absolute; bottom: .8rem; left: 0; right: 0; text-align: center; font-size: .75rem; color: var(--on-navy-muted); letter-spacing: .06em; }
+.listing-badges { position: absolute; top: .8rem; left: .8rem; right: .8rem; display: flex; justify-content: space-between; gap: .5rem; }
+.badge { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .6rem; border-radius: 999px; background: var(--paper); color: var(--navy); }
+.badge-gold { background: var(--gold); color: var(--navy-900); }
+.listing-body { padding: var(--space-5); display: grid; gap: var(--space-2); flex: 1; }
+.listing-loc { font-size: .82rem; color: var(--ink-muted); font-weight: 500; }
+.listing-title { font-size: 1.12rem; font-weight: 600; }
+.listing-price { font-family: var(--font-display); font-size: 1.75rem; font-weight: 600; color: var(--navy); }
+.listing-specs { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .85rem; color: var(--ink-muted); list-style: none; padding-top: var(--space-2); border-top: 1px solid var(--line); margin-top: var(--space-2); }
+.listing-foot { padding: 0 var(--space-5) var(--space-5); }
+.empty { grid-column: 1 / -1; padding: var(--space-7); text-align: center; color: var(--ink-muted); border: 1px dashed var(--line); border-radius: var(--radius-lg); }
+
+/* ─────────── Launches ─────────── */
+.risk-legend { border: 1px solid var(--navy-line); border-radius: var(--radius); margin-bottom: var(--space-6); background: var(--navy-800); }
+.risk-legend summary { cursor: pointer; padding: var(--space-4) var(--space-5); font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center; min-height: 48px; }
+.risk-legend summary::-webkit-details-marker { display: none; }
+.risk-legend summary::after { content: "+"; font-size: 1.4rem; color: var(--gold); transition: transform .3s var(--ease); }
+.risk-legend[open] summary::after { transform: rotate(45deg); }
+.risk-legend-body { padding: 0 var(--space-5) var(--space-5); display: grid; gap: var(--space-4); color: var(--on-navy-muted); font-size: .92rem; }
+.risk-legend-body ul { display: grid; gap: var(--space-3); }
+.risk-legend-body li { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.risk-legend-body a { color: var(--gold); }
+
+.risk-pill { display: inline-flex; align-items: center; gap: .45rem; font-size: .78rem; font-weight: 600; padding: .25rem .65rem; border-radius: 999px; background: var(--paper); color: var(--ink); white-space: nowrap; }
+.risk-dots { display: inline-flex; gap: 2px; }
+.risk-dots i { width: 6px; height: 6px; border-radius: 50%; background: #cfd5d9; }
+.risk-pill[data-level="low"] { color: var(--risk-low); }
+.risk-pill[data-level="low"] .risk-dots i:nth-child(1) { background: var(--risk-low); }
+.risk-pill[data-level="moderate"] { color: var(--risk-mod); }
+.risk-pill[data-level="moderate"] .risk-dots i:nth-child(-n+2) { background: var(--risk-mod); }
+.risk-pill[data-level="elevated"] { color: var(--risk-high); }
+.risk-pill[data-level="elevated"] .risk-dots i { background: var(--risk-high); }
+
+.launch-list { display: grid; gap: var(--space-5); }
+.launch { display: grid; border: 1px solid var(--navy-line); border-radius: var(--radius-lg); overflow: hidden; background: linear-gradient(180deg, rgba(255,255,255,.03), transparent); }
+.launch-when { padding: var(--space-5); border-bottom: 1px solid var(--navy-line); display: grid; gap: var(--space-4); align-content: start; }
+.launch-status { display: inline-flex; align-items: center; gap: .5rem; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+.launch-status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.launch-status[data-state="live"]::before { box-shadow: 0 0 0 0 rgba(194,171,124,.6); animation: pulse 2s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(194,171,124,0); } 100% { box-shadow: 0 0 0 0 rgba(194,171,124,0); } }
+.launch-dates { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.launch-dates dt { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--on-navy-muted); }
+.launch-dates dd { margin: .2rem 0 0; font-family: var(--font-display); font-size: 1.45rem; font-weight: 600; line-height: 1.15; }
+.launch-body { padding: var(--space-5); display: grid; gap: var(--space-4); }
+.launch-name { font-family: var(--font-display); font-size: var(--step-2); font-weight: 600; }
+.launch-loc { color: var(--on-navy-muted); font-size: .9rem; }
+.launch-facts { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; }
+.launch-facts li { font-size: .8rem; padding: .25rem .65rem; border: 1px solid var(--navy-line); border-radius: 999px; color: var(--on-navy); }
+.launch-summary { color: var(--on-navy-muted); }
+.risk-grid { display: grid; gap: var(--space-2); list-style: none; }
+@media (min-width: 600px) { .risk-grid { grid-template-columns: 1fr 1fr; } }
+.risk-item { background: rgba(255,255,255,.04); border-radius: var(--radius); padding: var(--space-3) var(--space-4); display: grid; gap: .35rem; }
+.risk-item-head { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .88rem; font-weight: 600; }
+.risk-item p { font-size: .84rem; color: var(--on-navy-muted); }
+.launch-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); padding-top: var(--space-2); }
+@media (min-width: 900px) {
+  .launch { grid-template-columns: 280px 1fr; }
+  .launch-when { border-bottom: 0; border-right: 1px solid var(--navy-line); padding: var(--space-6); }
+  .launch-dates { grid-template-columns: 1fr; }
+  .launch-body { padding: var(--space-6); }
+}
+
+/* ─────────── Register / form ─────────── */
+.register-grid { display: grid; gap: var(--space-7); }
+.register-copy .h2 { margin-bottom: var(--space-4); max-width: 20ch; }
+.checklist { display: grid; gap: var(--space-3); margin-top: var(--space-6); }
+.checklist li { position: relative; padding-left: 2rem; }
+.checklist li::before { content: ""; position: absolute; left: 0; top: .35em; width: 1.1rem; height: .6rem; border-left: 2px solid var(--gold-ink); border-bottom: 2px solid var(--gold-ink); transform: rotate(-45deg) scale(.8); }
+@media (min-width: 960px) { .register-grid { grid-template-columns: 1fr 1.1fr; gap: var(--space-8); align-items: start; } .register-copy { position: sticky; top: calc(var(--header-h) + var(--space-6)); } }
+
+.form-card { background: var(--paper); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: clamp(1.25rem, 1rem + 2vw, 2.5rem); display: grid; gap: var(--space-5); }
+.field { display: grid; gap: .4rem; align-content: start; border: 0; padding: 0; margin: 0; min-width: 0; }
+.field-row { display: grid; gap: var(--space-5); }
+@media (min-width: 600px) { .field-row { grid-template-columns: 1fr 1fr; } }
+.field label:not(.check), .field legend { font-size: .88rem; font-weight: 600; padding: 0; }
+.field input[type="text"], .field input[type="tel"], .field input[type="email"], .field select {
+  width: 100%; min-height: 50px; padding: .7rem .9rem; border: 1px solid #cfc6b4; border-radius: var(--radius-sm); background: #fff;
+  font-size: 1rem; transition: border-color .2s, box-shadow .2s;
+}
+.field select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--navy) 50%), linear-gradient(135deg, var(--navy) 50%, transparent 50%); background-position: calc(100% - 20px) 52%, calc(100% - 15px) 52%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 2.5rem; }
+.field input:focus, .field select:focus { outline: none; border-color: var(--navy); box-shadow: 0 0 0 3px rgba(34, 54, 67, .15); }
+.field [aria-invalid="true"] { border-color: var(--danger); }
+.field-hint { font-size: .8rem; color: var(--ink-muted); }
+.field-error { font-size: .82rem; color: var(--danger); font-weight: 500; }
+.field-error:empty { display: none; }
+.field.nested { margin-top: var(--space-3); padding-left: var(--space-5); border-left: 2px solid var(--gold); }
+.check { display: flex; gap: .7rem; align-items: flex-start; font-size: .92rem; cursor: pointer; }
+.check input { width: 20px; height: 20px; margin-top: .15rem; accent-color: var(--navy); flex: none; }
+.segmented { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: .4rem; }
+.field .segmented label { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: .5rem 1rem; border: 1px solid #cfc6b4; border-radius: 999px; font-size: .88rem; font-weight: 500; cursor: pointer; }
+.segmented input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.segmented label:has(input:checked) { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+.segmented label:has(input:focus-visible) { outline: 2px solid var(--navy); outline-offset: 2px; }
+.form-status:empty { display: none; }
+.form-status { padding: var(--space-4); border-radius: var(--radius-sm); font-size: .92rem; }
+.form-status[data-state="success"] { background: #e7f1ea; color: var(--success); }
+.form-status[data-state="error"] { background: #f7e6e3; color: var(--danger); }
+.form-status[data-state="info"] { background: #f1ece1; color: var(--ink); }
+.form-status a { font-weight: 600; }
+
+/* ─────────── Events ─────────── */
+.schedule { margin-bottom: var(--space-8); }
+.tabs { display: flex; gap: var(--space-2); overflow-x: auto; scrollbar-width: none; padding: 4px; margin: -4px -4px var(--space-5); }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { flex: none; min-height: 44px; padding: .55rem 1.2rem; border: 1px solid var(--line); border-radius: 999px; background: transparent; cursor: pointer; font-weight: 600; font-size: .92rem; transition: background-color .2s, color .2s, border-color .2s; }
+.tab:hover { border-color: var(--navy); }
+.tab[aria-selected="true"] { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+.tabs-underline { gap: var(--space-5); border-bottom: 1px solid var(--line); border-radius: 0; margin: 0 0 var(--space-6); padding: 0; }
+.tabs-underline .tab { border: 0; border-radius: 0; padding: .7rem 0; border-bottom: 2px solid transparent; margin-bottom: -1px; background: none; color: var(--ink-muted); }
+.tabs-underline .tab[aria-selected="true"] { background: none; color: var(--navy); border-bottom-color: var(--gold-ink); }
+.tab-panel:focus-visible { outline-offset: 6px; }
+
+.session-list { display: grid; border-top: 1px solid var(--line); }
+.session { display: grid; gap: var(--space-3) var(--space-5); padding: var(--space-5) 0; border-bottom: 1px solid var(--line); align-items: center; grid-template-columns: auto 1fr; }
+.session-date { width: 72px; text-align: center; background: var(--ivory); border-radius: var(--radius); padding: .5rem 0; line-height: 1.1; }
+.session-date b { display: block; font-family: var(--font-display); font-size: 2rem; font-weight: 600; color: var(--navy); }
+.session-date span { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); }
+.session-topic { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); }
+.session-title { font-size: 1.12rem; font-weight: 600; margin: .15rem 0 .25rem; }
+.session-meta { font-size: .88rem; color: var(--ink-muted); }
+.session-cta { grid-column: 1 / -1; }
+.session-ended { opacity: .55; }
+@media (min-width: 760px) { .session { grid-template-columns: auto 1fr auto; } .session-cta { grid-column: auto; } }
+
+.replays-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-4); margin-bottom: var(--space-5); }
+.replay-grid { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.replay { display: flex; flex-direction: column; border-radius: var(--radius-lg); background: var(--ivory); overflow: hidden; }
+.replay-thumb { position: relative; aspect-ratio: 16 / 9; background: linear-gradient(140deg, var(--navy), var(--navy-900)); color: var(--on-navy); display: grid; place-items: center; }
+.replay-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.replay-thumb .play { width: 54px; height: 54px; border-radius: 50%; background: var(--gold); display: grid; place-items: center; color: var(--navy-900); }
+.replay-thumb .duration { position: absolute; right: .6rem; bottom: .6rem; font-size: .75rem; font-weight: 600; background: rgba(22,36,46,.85); padding: .15rem .45rem; border-radius: 4px; }
+.replay-thumb .topic { position: absolute; left: .6rem; top: .6rem; }
+.replay-body { padding: var(--space-4) var(--space-5) var(--space-5); display: grid; gap: var(--space-2); flex: 1; align-content: start; }
+.replay-date { font-size: .8rem; color: var(--ink-muted); }
+.replay-title { font-size: 1.05rem; font-weight: 600; }
+.replay-summary { font-size: .88rem; color: var(--ink-muted); }
+.replay-link { margin-top: auto; padding-top: var(--space-3); }
+.replay-pending { font-size: .85rem; color: var(--ink-muted); font-style: italic; }
+.replay-channel { margin-top: var(--space-6); }
+
+/* ─────────── Reviews ─────────── */
+.reviews-grid { display: grid; gap: var(--space-7); }
+.reviews-summary .h2 { margin-bottom: var(--space-5); }
+.rating { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
+.rating-score { font-family: var(--font-display); font-size: 4rem; font-weight: 600; line-height: 1; color: var(--navy); }
+.stars { display: inline-flex; gap: 2px; color: var(--gold-ink); }
+.stars svg { width: 18px; height: 18px; }
+.rating-meta { font-size: .88rem; color: var(--ink-muted); }
+.reviews-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.review-track { display: grid; grid-auto-flow: column; grid-auto-columns: min(86%, 340px); gap: var(--space-4); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-4); scrollbar-width: thin; scrollbar-color: var(--gold) transparent; }
+.review { scroll-snap-align: start; background: var(--paper); border-radius: var(--radius-lg); padding: var(--space-5); box-shadow: var(--shadow); display: grid; gap: var(--space-3); align-content: start; }
+.review-head { display: flex; align-items: center; gap: var(--space-3); }
+.avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--navy); color: var(--gold); display: grid; place-items: center; font-weight: 700; }
+.review-name { font-weight: 600; }
+.review-when { font-size: .8rem; color: var(--ink-muted); }
+.review-text { font-size: .95rem; }
+.review-source { font-size: .78rem; color: var(--ink-muted); display: flex; align-items: center; gap: .4rem; }
+@media (min-width: 960px) { .reviews-grid { grid-template-columns: 360px 1fr; align-items: center; } }
+
+/* ─────────── Articles ─────────── */
+.insight-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.insight { border-bottom: 1px solid var(--line); }
+.insight-btn { width: 100%; text-align: left; background: none; border: 0; padding: var(--space-6) 0; cursor: pointer; display: grid; gap: var(--space-3); }
+.insight-btn:hover .insight-title { color: var(--gold-ink); }
+.insight-meta { display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; font-size: .8rem; color: var(--ink-muted); }
+.ai-badge { display: inline-flex; align-items: center; gap: .35rem; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--navy); background: rgba(194,171,124,.25); padding: .2rem .55rem; border-radius: 999px; }
+.insight-title { font-family: var(--font-display); font-size: var(--step-2); font-weight: 600; line-height: 1.2; transition: color .2s; max-width: 30ch; }
+.insight-excerpt { color: var(--ink-muted); max-width: 60ch; }
+.insight-more { font-weight: 600; font-size: .9rem; color: var(--navy); }
+@media (min-width: 900px) { .insight-btn { grid-template-columns: 220px 1fr; column-gap: var(--space-7); } .insight-btn > .insight-meta { grid-row: span 3; align-self: start; flex-direction: column; align-items: flex-start; padding-top: .5rem; } }
+.press-list { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.press { background: var(--ivory); border-radius: var(--radius-lg); padding: var(--space-5); display: grid; gap: var(--space-3); align-content: start; }
+.press-pub { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); }
+.press-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; }
+
+/* ─────────── Testimonials ─────────── */
+.video-grid { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.video-card { display: grid; gap: var(--space-4); }
+.video-poster { position: relative; aspect-ratio: 4 / 5; border-radius: var(--radius-lg); overflow: hidden; background: linear-gradient(160deg, var(--navy-700), var(--navy-900)); border: 1px solid var(--navy-line); width: 100%; padding: 0; cursor: pointer; color: var(--on-navy); text-align: left; }
+.video-poster[disabled] { cursor: default; }
+.video-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
+.video-poster:not([disabled]):hover img { transform: scale(1.04); }
+.video-poster::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(22,36,46,.92)); }
+.video-poster .play { position: absolute; z-index: 1; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 68px; border-radius: 50%; background: var(--gold); color: var(--navy-900); display: grid; place-items: center; transition: transform .3s var(--ease); }
+.video-poster:not([disabled]):hover .play { transform: translate(-50%, -50%) scale(1.08); }
+.video-poster[disabled] .play { background: rgba(194,171,124,.25); color: var(--gold); }
+.video-caption { position: absolute; z-index: 1; left: var(--space-5); right: var(--space-5); bottom: var(--space-5); display: grid; gap: .35rem; }
+.video-quote { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.2; font-weight: 500; }
+.video-who { font-size: .85rem; color: var(--on-navy-muted); }
+.video-pending { position: absolute; z-index: 1; top: var(--space-4); left: var(--space-4); }
+
+/* ─────────── About ─────────── */
+.mission { padding-bottom: var(--space-8); border-bottom: 1px solid var(--line); margin-bottom: var(--space-8); }
+.mission-statement { font-family: var(--font-display); font-weight: 500; font-size: var(--step-3); line-height: 1.12; max-width: 24ch; text-wrap: balance; }
+.mission-statement em { color: var(--gold-ink); }
+.services { margin-bottom: var(--space-8); }
+.services .h3, .process .h3 { margin-bottom: var(--space-5); }
+.service-grid { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.service-grid li { background: var(--ivory); padding: var(--space-6) var(--space-5); display: grid; gap: var(--space-2); align-content: start; }
+.service-grid h4 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 600; }
+.service-grid p { color: var(--ink-muted); font-size: .95rem; }
+.steps { display: grid; gap: var(--space-5); counter-reset: step; }
+.steps li { display: grid; gap: var(--space-2); padding-top: var(--space-4); border-top: 2px solid var(--navy); }
+.step-num { display: block; line-height: 1; font-family: var(--font-display); font-size: 1.1rem; color: var(--gold-ink); font-weight: 600; }
+.steps h4 { font-size: 1.1rem; font-weight: 600; }
+.steps p { font-size: .92rem; color: var(--ink-muted); }
+@media (min-width: 720px) { .steps { grid-template-columns: repeat(5, 1fr); } }
+
+/* ─────────── Closing & footer ─────────── */
+.closing { background: radial-gradient(90% 120% at 15% 100%, var(--navy-700), var(--navy) 50%, var(--navy-900)); color: var(--on-navy); padding: var(--space-9) 0; text-align: center; }
+.closing-inner { display: grid; justify-items: center; }
+.closing .display { max-width: 14ch; }
+.closing .hero-actions { justify-content: center; }
+.site-footer { background: var(--navy-900); color: var(--on-navy-muted); padding: var(--space-8) 0 var(--space-6); font-size: .9rem; }
+.footer-grid { display: grid; gap: var(--space-6); padding-bottom: var(--space-6); border-bottom: 1px solid var(--navy-line); }
+.footer-note { margin-top: var(--space-3); }
+.footer-links { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .2rem var(--space-5); }
+.footer-links a { display: inline-block; padding: .35rem 0; text-decoration: none; }
+.footer-links a:hover, .footer-contact a:hover { color: var(--gold); }
+.footer-contact { display: grid; gap: .4rem; align-content: start; }
+.footer-contact a { text-decoration: none; }
+.footer-legal { padding-top: var(--space-5); display: grid; gap: var(--space-2); font-size: .8rem; }
+@media (min-width: 860px) { .footer-grid { grid-template-columns: 1.2fr 1.2fr 1fr; } }
+
+/* ─────────── Dialogs ─────────── */
+.modal { border: 0; padding: 0; border-radius: var(--radius-lg); width: min(720px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); background: var(--paper); color: var(--ink); box-shadow: 0 40px 80px -30px rgba(0,0,0,.5); }
+.modal::backdrop { background: rgba(22, 36, 46, .72); backdrop-filter: blur(4px); }
+.modal-inner { position: relative; padding: clamp(1.5rem, 1rem + 3vw, 3rem); overflow-y: auto; max-height: calc(100dvh - 48px); }
+.modal-close { position: absolute; top: .75rem; right: .75rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); font-size: 1.5rem; line-height: 1; cursor: pointer; z-index: 2; }
+.modal-close:hover { background: var(--ivory); }
+.modal article h2 { font-family: var(--font-display); font-size: var(--step-3); font-weight: 600; margin: var(--space-3) 0 var(--space-5); padding-right: 2.5rem; }
+.modal article p { margin-bottom: var(--space-4); max-width: 62ch; }
+.modal article .disclosure { font-size: .85rem; color: var(--ink-muted); border-top: 1px solid var(--line); padding-top: var(--space-4); margin-top: var(--space-5); }
+.modal-video { width: min(960px, calc(100vw - 32px)); background: var(--navy-900); }
+.modal-video .modal-inner { padding: 3.5rem var(--space-4) var(--space-4); }
+.modal-video .modal-close { background: var(--navy-800); color: var(--on-navy); border-color: var(--navy-line); }
+.video-frame { aspect-ratio: 16 / 9; }
+.video-frame iframe { width: 100%; height: 100%; border: 0; border-radius: var(--radius); }
+
+/* ─────────── Motion ─────────── */
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+.js .reveal.is-in { opacity: 1; transform: none; }
+.js .hero-lines .draw { stroke-dasharray: 1600; stroke-dashoffset: 1600; animation: draw 3.2s var(--ease) .2s forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.js .hero-copy > * { animation: rise 1s var(--ease) both; }
+.js .hero-copy > :nth-child(2) { animation-delay: .1s; }
+.js .hero-copy > :nth-child(3) { animation-delay: .2s; }
+.js .hero-copy > :nth-child(4) { animation-delay: .3s; }
+.js .upnext { animation: rise 1s var(--ease) .45s both; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+  .js .reveal { opacity: 1; transform: none; }
+  .js .hero-lines .draw { stroke-dashoffset: 0; }
+}
+
+</style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ───────── Header ───────── -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Live A Home — back to top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 19 20 6l15 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 34V20.5M29 34V20.5M14 34l6-15 6 15M16.4 28h7.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand-name">Live A Home<span class="brand-sg">SG</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#launches">New Launches</a></li>
+          <li><a href="#events">Masterclasses</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#stories">Testimonials</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-gold btn-sm header-cta" href="#register">Register for a preview</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span class="sr-only">Open menu</span>
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+      <nav aria-label="Mobile">
+        <ul>
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#launches">New Launches</a></li>
+          <li><a href="#events">Masterclasses</a></li>
+          <li><a href="#reviews">Google Reviews</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#stories">Testimonials</a></li>
+          <li><a href="#about">Service &amp; Mission</a></li>
+        </ul>
+        <a class="btn btn-gold btn-block" href="#register">Register for a preview</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────── Hero ───────── -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <svg class="hero-lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <path class="draw" d="M0 640H1200"/>
+          <path class="draw" d="M120 640V380h90v260M210 640V300h70v340M300 640V420h110v220"/>
+          <path class="draw" d="M760 640V250h80v390M840 640V170h96v470M936 640V330h70v310M1030 640V400h120v240"/>
+          <path class="draw" d="M840 170l48-60 48 60"/>
+          <path class="draw" d="M460 640V500h240v140M460 500l120-86 120 86"/>
+        </g>
+      </svg>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Singapore property · Team Live A Home</p>
+          <h1 id="hero-title" class="display">Move with the <em>full picture.</em></h1>
+          <p class="lede">Listings from our team, new launches with honest risk markers, and a monthly masterclass — so every decision is one you understand before you sign.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#register">Register for a showflat preview</a>
+            <a class="btn btn-ghost-light" href="#events">See this month's masterclass</a>
+          </div>
+        </div>
+
+        <div class="upnext" role="region" aria-labelledby="upnext-title">
+          <h2 id="upnext-title" class="upnext-title">Up next</h2>
+          <div data-upnext>
+            <p class="upnext-empty">Launch and masterclass dates appear here.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Listings ───────── -->
+    <section class="section section-ivory" id="listings" aria-labelledby="listings-title">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow eyebrow-ink">Team listings</p>
+            <h2 id="listings-title" class="h2">Homes our team is moving right now.</h2>
+          </div>
+          <p class="section-intro">Every listing is handled by one of us directly — ask for a viewing and you'll speak to the agent who knows the home.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter listings">
+          <div class="chip-group" data-filter-group="deal">
+            <button class="chip" type="button" aria-pressed="true" data-value="all">All</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Sale">For sale</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Rent">For rent</button>
+          </div>
+          <div class="chip-group" data-filter-group="type">
+            <button class="chip" type="button" aria-pressed="true" data-value="all">Any type</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="HDB">HDB</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Condo">Condo</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Landed">Landed</button>
+          </div>
+        </div>
+        <p class="sr-only" aria-live="polite" data-listing-count></p>
+        <ul class="listing-grid" data-listings role="list"></ul>
+        <noscript><p class="notice">Turn on JavaScript to browse listings, or contact the team directly.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ───────── New launches ───────── -->
+    <section class="section section-navy" id="launches" aria-labelledby="launches-title">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">New launches</p>
+            <h2 id="launches-title" class="h2">Launch dates, guides and the risks worth knowing.</h2>
+          </div>
+          <p class="section-intro">Each launch comes with a downloadable ebook and four risk markers from our research — read them before preview weekend, not after.</p>
+        </div>
+
+        <details class="risk-legend">
+          <summary>How to read the risk markers</summary>
+          <div class="risk-legend-body">
+            <ul role="list">
+              <li><span class="risk-pill" data-level="low"><span class="risk-dots" aria-hidden="true"><i></i><i></i><i></i></span>Low</span> Little reason for concern on this factor.</li>
+              <li><span class="risk-pill" data-level="moderate"><span class="risk-dots" aria-hidden="true"><i></i><i></i><i></i></span>Moderate</span> Worth factoring into your plan.</li>
+              <li><span class="risk-pill" data-level="elevated"><span class="risk-dots" aria-hidden="true"><i></i><i></i><i></i></span>Elevated</span> Discuss with us before committing.</li>
+            </ul>
+            <p>Markers reflect our team's research at the time of writing. They are not financial advice and don't replace your own due diligence. <a href="#articles" data-open-insight="0">Read how we score them</a>.</p>
+          </div>
+        </details>
+
+        <ol class="launch-list" data-launches role="list"></ol>
+      </div>
+    </section>
+
+    <!-- ───────── Register ───────── -->
+    <section class="section section-ivory register" id="register" aria-labelledby="register-title">
+      <div class="container register-grid">
+        <div class="register-copy">
+          <p class="eyebrow eyebrow-ink">Register</p>
+          <h2 id="register-title" class="h2">Book a showflat preview, a viewing or a masterclass seat.</h2>
+          <p class="section-intro">One short form. We'll confirm your slot personally — usually within one working day.</p>
+          <ul class="checklist" role="list">
+            <li>Priority preview slots before public launch weekend</li>
+            <li>The project ebook and price guidance when released</li>
+            <li>A seat at the monthly masterclass, if you'd like one</li>
+          </ul>
+        </div>
+
+        <form class="form-card" data-register-form novalidate>
+          <div class="field">
+            <label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field-error" id="f-name-err" data-error-for="name"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-mobile">Mobile number</label>
+              <input id="f-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="9123 4567" required aria-describedby="f-mobile-hint f-mobile-err">
+              <p class="field-hint" id="f-mobile-hint">Singapore number, 8 digits</p>
+              <p class="field-error" id="f-mobile-err" data-error-for="mobile"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+              <p class="field-error" id="f-email-err" data-error-for="email"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-interest">I'm interested in</label>
+            <select id="f-interest" name="interest" required aria-describedby="f-interest-err" data-interest-select>
+              <option value="">Choose one…</option>
+            </select>
+            <p class="field-error" id="f-interest-err" data-error-for="interest"></p>
+          </div>
+          <fieldset class="field">
+            <legend>Preferred time</legend>
+            <div class="segmented">
+              <label><input type="radio" name="slot" value="Weekday evening" checked> Weekday evening</label>
+              <label><input type="radio" name="slot" value="Weekend"> Weekend</label>
+              <label><input type="radio" name="slot" value="Flexible"> Flexible</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label class="check"><input type="checkbox" name="masterclassOptIn" data-mc-optin> Also save me a seat at a masterclass</label>
+            <div class="field nested" hidden data-mc-wrap>
+              <label for="f-mc">Which session?</label>
+              <select id="f-mc" name="masterclass" data-mc-select></select>
+            </div>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" name="consent" required aria-describedby="f-consent-err"> I agree to be contacted about my enquiry, in line with the PDPA.</label>
+            <p class="field-error" id="f-consent-err" data-error-for="consent"></p>
+          </div>
+          <button class="btn btn-navy btn-block" type="submit" data-submit>Register my interest</button>
+          <div class="form-status" role="status" aria-live="polite" data-form-status></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ───────── Events ───────── -->
+    <section class="section section-paper" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow eyebrow-ink">Events</p>
+            <h2 id="events-title" class="h2">The masterclass, month by month.</h2>
+          </div>
+          <p class="section-intro">Practical sessions on buying, selling and investing in Singapore property. Missed one? Every past session is on replay.</p>
+        </div>
+
+        <div class="schedule">
+          <div class="tabs" role="tablist" aria-label="Masterclass months" data-month-tabs></div>
+          <div data-month-panels></div>
+        </div>
+
+        <div class="replays">
+          <div class="replays-head">
+            <h3 class="h3">Replays</h3>
+            <div class="chip-group" role="group" aria-label="Filter replays by topic" data-replay-filters></div>
+          </div>
+          <ul class="replay-grid" role="list" data-replays></ul>
+          <p class="replay-channel" data-youtube-channel hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Reviews ───────── -->
+    <section class="section section-ivory" id="reviews" aria-labelledby="reviews-title">
+      <div class="container reviews-grid">
+        <div class="reviews-summary">
+          <p class="eyebrow eyebrow-ink">Google reviews</p>
+          <h2 id="reviews-title" class="h2">In our clients' words.</h2>
+          <div class="rating" data-rating></div>
+          <div class="reviews-actions" data-review-actions></div>
+        </div>
+        <ul class="review-track" role="list" data-reviews tabindex="0" aria-label="Google reviews, scroll horizontally"></ul>
+      </div>
+    </section>
+
+    <!-- ───────── Articles ───────── -->
+    <section class="section section-paper" id="articles" aria-labelledby="articles-title">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow eyebrow-ink">Articles</p>
+            <h2 id="articles-title" class="h2">Research you can read for yourself.</h2>
+          </div>
+          <p class="section-intro">Our own write-ups — drafted with our AI research agent and reviewed by the team — alongside coverage in the press.</p>
+        </div>
+
+        <div class="tabs tabs-underline" role="tablist" aria-label="Article type">
+          <button class="tab" role="tab" id="tab-insights" aria-controls="panel-insights" aria-selected="true">Our insights</button>
+          <button class="tab" role="tab" id="tab-press" aria-controls="panel-press" aria-selected="false" tabindex="-1">In the press</button>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-insights" aria-labelledby="tab-insights" tabindex="0">
+          <ul class="insight-list" role="list" data-insights></ul>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-press" aria-labelledby="tab-press" tabindex="0" hidden>
+          <ul class="press-list" role="list" data-press></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Testimonials ───────── -->
+    <section class="section section-navy" id="stories" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">Testimonials</p>
+            <h2 id="stories-title" class="h2">Clients, on camera.</h2>
+          </div>
+          <p class="section-intro">Short conversations with the people we've helped move — first homes, upgrades and sales.</p>
+        </div>
+        <ul class="video-grid" role="list" data-testimonials></ul>
+      </div>
+    </section>
+
+    <!-- ───────── Service & Mission ───────── -->
+    <section class="section section-ivory" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="mission">
+          <p class="eyebrow eyebrow-ink">Service &amp; mission</p>
+          <h2 id="about-title" class="mission-statement">We help Singapore families make property decisions with the full picture — the upside, the risks and the numbers — <em>before</em> they commit.</h2>
+        </div>
+
+        <div class="services">
+          <h3 class="h3">What we do</h3>
+          <ul class="service-grid" role="list">
+            <li><h4>Buying</h4><p>Resale and new launch, from shortlisting to keys — with a clear view of what you're paying for.</p></li>
+            <li><h4>Selling</h4><p>Pricing grounded in recent transactions, presentation that lets the home speak, and steady negotiation.</p></li>
+            <li><h4>Leasing</h4><p>Tenant screening, tenancy paperwork and handover for landlords and tenants.</p></li>
+            <li><h4>New launch advisory</h4><p>Ebooks, risk markers and priority previews so you go into launch weekend prepared.</p></li>
+            <li><h4>Masterclasses</h4><p>Monthly sessions on the market, financing and planning — free to attend, recorded for replay.</p></li>
+            <li><h4>Upgrader planning</h4><p>Timelines and cash-flow maps for moving from HDB to private, or rightsizing later in life.</p></li>
+          </ul>
+        </div>
+
+        <div class="process">
+          <h3 class="h3">How we work with you</h3>
+          <ol class="steps" role="list">
+            <li><span class="step-num" aria-hidden="true">01</span><h4>Learn</h4><p>Start at a masterclass or a one-to-one review of your budget and goals.</p></li>
+            <li><span class="step-num" aria-hidden="true">02</span><h4>Shortlist</h4><p>We narrow options using transaction data and our risk markers.</p></li>
+            <li><span class="step-num" aria-hidden="true">03</span><h4>View</h4><p>Priority showflat previews and accompanied viewings.</p></li>
+            <li><span class="step-num" aria-hidden="true">04</span><h4>Decide</h4><p>Negotiation, paperwork and financing coordinated end to end.</p></li>
+            <li><span class="step-num" aria-hidden="true">05</span><h4>Settle in</h4><p>Help with handover, defects and, when you're ready, the next move.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── Closing ───────── -->
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="container closing-inner">
+        <h2 id="closing-title" class="display display-sm">Your next move, <em>fully understood.</em></h2>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#register">Register for a showflat preview</a>
+          <a class="btn btn-ghost-light" href="#events">Join a masterclass</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 19 20 6l15 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 34V20.5M29 34V20.5M14 34l6-15 6 15M16.4 28h7.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="brand-name">Live A Home<span class="brand-sg">SG</span></span>
+        </a>
+        <p class="footer-note">Property decisions with the full picture.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#listings">Listings</a></li>
+          <li><a href="#launches">New Launches</a></li>
+          <li><a href="#events">Masterclasses</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#stories">Testimonials</a></li>
+          <li><a href="#about">Service &amp; Mission</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact" data-footer-contact></div>
+    </div>
+    <div class="container footer-legal">
+      <p data-cea></p>
+      <p>Information on this site is general and not financial advice. Launch details are subject to change by developers. © <span data-year>2026</span> Live A Home.</p>
+    </div>
+  </footer>
+
+  <!-- Dialogs -->
+  <dialog class="modal" data-article-dialog aria-labelledby="article-dialog-title">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" data-close-dialog aria-label="Close article">×</button>
+      <article data-article-body></article>
+    </div>
+  </dialog>
+  <dialog class="modal modal-video" data-video-dialog aria-label="Testimonial video">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" data-close-dialog aria-label="Close video">×</button>
+      <div class="video-frame" data-video-frame></div>
+    </div>
+  </dialog>
+
+  <script>
+/*
+ * ─────────────────────────────────────────────────────────────
+ *  SITE CONTENT — edit this file to update the website.
+ *  Every list below renders automatically on the page.
+ *
+ *  Items marked `sample: true` show a small "Sample" tag on the
+ *  site. Replace them with real content and delete the flag.
+ *
+ *  Dates: use ISO format with the Singapore offset, e.g.
+ *  "2027-01-10T14:00:00+08:00". Past masterclasses drop out of
+ *  the schedule automatically; launch statuses update by date.
+ * ─────────────────────────────────────────────────────────────
+ */
+window.SITE = {
+  config: {
+    brand: "Live A Home",
+    // Registration form delivery — set ONE of these (checked in this order):
+    // 1. A form service endpoint that accepts JSON POST (e.g. Formspree, Getform, your CRM webhook)
+    formEndpoint: "",
+    // 2. WhatsApp number in international format, digits only (e.g. "6591234567")
+    whatsapp: "",
+    // 3. Email address — opens the visitor's email app with the details filled in
+    email: "",
+
+    googleReviewsUrl: "",      // Link to your Google Business Profile reviews
+    googleWriteReviewUrl: "",  // "Write a review" short link from Google Business Profile
+    youtubeChannelUrl: "",     // e.g. "https://www.youtube.com/@yourchannel"
+    instagramUrl: "",
+    ceaAgency: "",             // e.g. "Agency Name · Licence L3XXXXXXX"
+  },
+
+  /* ── TEAM LISTINGS ─────────────────────────────────────── */
+  listings: [
+    { sample: true, title: "Three-bedroom condominium", area: "Marine Parade", district: "D15", type: "Condo", deal: "Sale", price: "S$2,180,000", size: "1,163 sqft", beds: 3, baths: 2, tenure: "99-year", image: "", agent: "Team lead" },
+    { sample: true, title: "Five-room HDB flat, high floor", area: "Punggol", district: "D19", type: "HDB", deal: "Sale", price: "S$788,000", size: "1,206 sqft", beds: 3, baths: 2, tenure: "99-year", image: "", agent: "Associate" },
+    { sample: true, title: "Two-bedroom with study", area: "Tiong Bahru", district: "D03", type: "Condo", deal: "Rent", price: "S$5,200 / month", size: "764 sqft", beds: 2, baths: 2, tenure: "Freehold", image: "", agent: "Associate" },
+    { sample: true, title: "Intermediate terrace house", area: "Serangoon Gardens", district: "D19", type: "Landed", deal: "Sale", price: "S$4,350,000", size: "1,722 sqft land", beds: 5, baths: 4, tenure: "999-year", image: "", agent: "Team lead" },
+    { sample: true, title: "Four-room HDB, near MRT", area: "Toa Payoh", district: "D12", type: "HDB", deal: "Rent", price: "S$3,600 / month", size: "990 sqft", beds: 3, baths: 2, tenure: "99-year", image: "", agent: "Associate" },
+    { sample: true, title: "One-bedroom loft", area: "Novena", district: "D11", type: "Condo", deal: "Sale", price: "S$1,250,000", size: "560 sqft", beds: 1, baths: 1, tenure: "Freehold", image: "", agent: "Associate" },
+  ],
+
+  /* ── NEW LAUNCHES ──────────────────────────────────────── *
+   * risks: level is "low" | "moderate" | "elevated"
+   * ebookUrl: path or link to the PDF guide for this launch
+   */
+  launches: [
+    {
+      sample: true,
+      name: "Project Linden",
+      area: "Bukit Timah",
+      district: "D10",
+      tenure: "Freehold",
+      units: "~ 220 units",
+      mix: "1 to 4 bedrooms",
+      previewDate: "2026-12-12T10:00:00+08:00",
+      launchDate: "2027-01-10T10:00:00+08:00",
+      ebookUrl: "ebooks/sample-launch-guide.pdf",
+      summary: "Low-rise freehold development near nature reserves and established schools.",
+      risks: [
+        { label: "Supply nearby", level: "low", note: "Few competing launches within 1 km." },
+        { label: "Entry price vs. area resale", level: "elevated", note: "Expected premium over nearby resale; plan for a longer hold." },
+        { label: "Rental demand", level: "moderate", note: "Family-oriented tenant pool; slower leasing for 1-bedders." },
+        { label: "Tenure", level: "low", note: "Freehold." },
+      ],
+    },
+    {
+      sample: true,
+      name: "Project Harbour",
+      area: "Pasir Panjang",
+      district: "D05",
+      tenure: "99-year",
+      units: "~ 540 units",
+      mix: "1 to 5 bedrooms",
+      previewDate: "2027-01-23T10:00:00+08:00",
+      launchDate: "2027-02-20T10:00:00+08:00",
+      ebookUrl: "ebooks/sample-launch-guide.pdf",
+      summary: "Large-format development along the Greater Southern Waterfront growth corridor.",
+      risks: [
+        { label: "Supply nearby", level: "elevated", note: "Several sites in the same corridor over the next few years." },
+        { label: "Entry price vs. area resale", level: "moderate", note: "Priced in line with recent launches nearby." },
+        { label: "Rental demand", level: "low", note: "Close to business parks and universities." },
+        { label: "Tenure", level: "moderate", note: "99-year lease; factor in lease decay for long holds." },
+      ],
+    },
+    {
+      sample: true,
+      name: "Project Teak",
+      area: "Tampines",
+      district: "D18",
+      tenure: "99-year",
+      units: "~ 380 units",
+      mix: "2 to 5 bedrooms",
+      previewDate: "2027-03-06T10:00:00+08:00",
+      launchDate: "2027-03-27T10:00:00+08:00",
+      ebookUrl: "ebooks/sample-launch-guide.pdf",
+      summary: "Mass-market launch aimed at HDB upgraders in the east regional centre.",
+      risks: [
+        { label: "Supply nearby", level: "moderate", note: "One other launch expected in the area within 12 months." },
+        { label: "Entry price vs. area resale", level: "low", note: "Pricing expected close to newer resale condos." },
+        { label: "Rental demand", level: "moderate", note: "Steady, but yields depend on unit type." },
+        { label: "Tenure", level: "moderate", note: "99-year lease." },
+      ],
+    },
+  ],
+
+  /* ── MASTERCLASS SCHEDULE ──────────────────────────────── */
+  masterclasses: [
+    { sample: true, date: "2026-12-13T14:00:00+08:00", minutes: 120, title: "2027 property outlook: what changed this year", topic: "Market", format: "In person", venue: "Venue to be confirmed" },
+    { sample: true, date: "2026-12-20T19:30:00+08:00", minutes: 90,  title: "First-timer foundations: from budget to keys", topic: "Financing", format: "Online", venue: "Zoom — link sent after registration" },
+    { sample: true, date: "2027-01-10T14:00:00+08:00", minutes: 120, title: "New launch vs. resale: reading the numbers", topic: "New launches", format: "In person", venue: "Venue to be confirmed" },
+    { sample: true, date: "2027-01-24T19:30:00+08:00", minutes: 90,  title: "Upgrader roadmap: timing your HDB-to-condo move", topic: "Planning", format: "Online", venue: "Zoom — link sent after registration" },
+    { sample: true, date: "2027-02-07T14:00:00+08:00", minutes: 120, title: "Rental yield reality check", topic: "Investment", format: "In person", venue: "Venue to be confirmed" },
+    { sample: true, date: "2027-02-21T19:30:00+08:00", minutes: 90,  title: "How to read a showflat (and what it won't show you)", topic: "New launches", format: "Online", venue: "Zoom — link sent after registration" },
+  ],
+
+  /* ── MASTERCLASS REPLAYS ───────────────────────────────── *
+   * youtubeUrl: full link to the video on YouTube
+   */
+  replays: [
+    { sample: true, date: "2026-11-15", title: "Reading a new launch price list", topic: "New launches", duration: "1h 12m", youtubeUrl: "", summary: "How price lists are structured, where the value sits in a stack, and the questions to ask before you ballot." },
+    { sample: true, date: "2026-10-18", title: "Stamp duties, explained simply", topic: "Policy", duration: "58m", youtubeUrl: "", summary: "The types of stamp duty buyers and sellers meet, and how they change the maths of a move." },
+    { sample: true, date: "2026-09-20", title: "Financing 101: loan limits and ratios", topic: "Financing", duration: "1h 05m", youtubeUrl: "", summary: "A walkthrough of the ratios banks use, so you know your real budget before viewing." },
+    { sample: true, date: "2026-08-16", title: "Choosing a district for the next ten years", topic: "Market", duration: "1h 20m", youtubeUrl: "", summary: "Using master plan signals, transport and supply to compare neighbourhoods." },
+  ],
+
+  /* ── GOOGLE REVIEWS ────────────────────────────────────── *
+   * Copy reviews from your Google Business Profile.
+   * For live syncing, see website/README.md.
+   */
+  reviews: {
+    sample: true,
+    rating: 5.0,
+    count: 0,
+    items: [
+      { sample: true, name: "Reviewer name", when: "Month 2026", rating: 5, text: "Paste the reviewer's words from Google here, exactly as written." },
+      { sample: true, name: "Reviewer name", when: "Month 2026", rating: 5, text: "Paste the reviewer's words from Google here, exactly as written." },
+      { sample: true, name: "Reviewer name", when: "Month 2026", rating: 5, text: "Paste the reviewer's words from Google here, exactly as written." },
+      { sample: true, name: "Reviewer name", when: "Month 2026", rating: 5, text: "Paste the reviewer's words from Google here, exactly as written." },
+    ],
+  },
+
+  /* ── ARTICLES ──────────────────────────────────────────── *
+   * press: links out to coverage in newspapers & publications
+   * insights: your own write-ups (drafted with the AI research agent)
+   */
+  press: [
+    { sample: true, publisher: "Publication name", date: "2026-11-02", title: "Headline of the feature — links to the original article", url: "" },
+    { sample: true, publisher: "Publication name", date: "2026-09-14", title: "Headline of the interview or quote — links to the source", url: "" },
+  ],
+
+  insights: [
+    {
+      sample: true,
+      date: "2026-11-25",
+      title: "What our risk markers mean — and what they don't",
+      topic: "New launches",
+      readMins: 4,
+      excerpt: "Every launch we cover carries four markers. Here is how we score them, and why none of them is a verdict.",
+      body: [
+        "Every new launch on this site carries four risk markers: supply nearby, entry price versus area resale, rental demand and tenure. Each is rated low, moderate or elevated.",
+        "Supply nearby looks at how many other projects are likely to compete for the same buyers and tenants around the time you would want to sell or lease.",
+        "Entry price versus area resale compares the expected launch pricing with recent transactions for comparable resale homes close by. An elevated reading doesn't make a project a poor buy; it means the plan should allow for a longer hold.",
+        "Rental demand considers the likely tenant pool — proximity to work hubs, schools and transport — and which unit types tend to lease well.",
+        "Tenure is the simplest: freehold, 999-year or 99-year, and what that means for the length of time you expect to hold.",
+        "Markers are a starting point for a conversation, not financial advice. Your own budget, timeline and goals decide what matters most — which is exactly what we cover in a one-to-one review.",
+      ],
+    },
+    {
+      sample: true,
+      date: "2026-11-08",
+      title: "Seven checks at a showflat that have nothing to do with the styling",
+      topic: "Buying",
+      readMins: 5,
+      excerpt: "Showflats are designed to impress. These are the questions that tell you what living there will actually be like.",
+      body: [
+        "1. Ask which stack the showflat represents, then find that stack on the site plan. Orientation and facing change everything.",
+        "2. Look for what the showflat hides: structural columns, bay windows and air-con ledges that count towards the area you pay for.",
+        "3. Check ceiling heights in the showflat against the brochure — loose furniture and lighting can make rooms feel larger.",
+        "4. Ask about the finishes list. Styled pieces are often not included in the sale.",
+        "5. Note the distance to the refuse point, substation and road on the site plan.",
+        "6. Ask for the expected completion date and the payment schedule, then map both against your own timeline.",
+        "7. Leave with the floor plan and price list, and compare at home — not in the gallery.",
+      ],
+    },
+    {
+      sample: true,
+      date: "2026-10-21",
+      title: "Before you book: a calm new launch checklist",
+      topic: "Planning",
+      readMins: 3,
+      excerpt: "A short list to work through before launch day so the decision stays yours.",
+      body: [
+        "Confirm your financing with an in-principle approval before preview weekend.",
+        "Set your ceiling price and preferred unit types in writing, and bring a second choice.",
+        "Understand the payment schedule for the project you are considering and how it interacts with your current home.",
+        "Read the risk markers on our launch pages and ask us about anything rated elevated.",
+        "Book a preview slot early — the best stacks are often decided in the first weekend.",
+      ],
+    },
+  ],
+
+  /* ── TESTIMONIAL VIDEOS ────────────────────────────────── *
+   * youtubeId: the code after "v=" in a YouTube link
+   */
+  testimonials: [
+    { sample: true, name: "Client name", context: "First-time buyers", quote: "Client's one-line takeaway from the video goes here.", youtubeId: "" },
+    { sample: true, name: "Client name", context: "HDB upgraders", quote: "Client's one-line takeaway from the video goes here.", youtubeId: "" },
+    { sample: true, name: "Client name", context: "Sellers", quote: "Client's one-line takeaway from the video goes here.", youtubeId: "" },
+  ],
+};
+
+</script>
+  <script>
+(() => {
+  "use strict";
+
+  const S = window.SITE || {};
+  const C = S.config || {};
+  const TZ = "Asia/Singapore";
+  const now = new Date();
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ─────────── Helpers ─────────── */
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (d, opts) => new Intl.DateTimeFormat("en-SG", { timeZone: TZ, ...opts }).format(new Date(d));
+  const fmtDate = (d) => fmt(d, { day: "numeric", month: "short", year: "numeric" });
+  const fmtDay = (d) => fmt(d, { day: "numeric" });
+  const fmtMon = (d) => fmt(d, { month: "short" });
+  const fmtTime = (d) => fmt(d, { hour: "numeric", minute: "2-digit" }).replace(" ", " ");
+  const fmtWeekday = (d) => fmt(d, { weekday: "short" });
+  const monthKey = (d) => { const p = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit" }).formatToParts(new Date(d)); return `${p.find((x) => x.type === "year").value}-${p.find((x) => x.type === "month").value}`; };
+  const monthLabel = (d) => fmt(d, { month: "long", year: "numeric" });
+  const daysUntil = (d) => Math.ceil((new Date(d) - now) / 86400000);
+  const sample = (item) => (item && item.sample ? ' <span class="tag-sample">Sample</span>' : "");
+  const isUrl = (u) => typeof u === "string" && /^https?:\/\//i.test(u);
+  const ytId = (url) => {
+    if (!url) return "";
+    const m = String(url).match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/);
+    return m ? m[1] : /^[\w-]{11}$/.test(url) ? url : "";
+  };
+  const icon = {
+    play: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>',
+    download: '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    ext: '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M17 14v5H5V7h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor"/></svg>',
+    home: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 32 10l24 20M16 54V27M48 54V27M16 54h32M26 54V40h12v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+    tower: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 56V10h20v46M38 56V24h12v32M10 56h46M24 18h8M24 26h8M24 34h8M24 42h8M43 32h3M43 40h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+    block: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 56V14h40v42M8 56h48M20 22h6M38 22h6M20 32h6M38 32h6M20 42h6M38 42h6M28 56V48h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
+  };
+  const stars = (n) => `<span class="stars" aria-hidden="true">${icon.star.repeat(Math.round(n))}</span>`;
+
+  /* ─────────── Interest options (shared by form + CTAs) ─────────── */
+  const upcomingClasses = (S.masterclasses || []).filter((m) => new Date(m.date) > now).sort((a, b) => new Date(a.date) - new Date(b.date));
+  const interestValue = {
+    launch: (l) => `Showflat preview — ${l.name}`,
+    listing: (l) => `Viewing — ${l.title}, ${l.area}`,
+    masterclass: (m) => `Masterclass — ${m.title} (${fmtDate(m.date)})`,
+  };
+
+  /* ─────────── Up next (hero) ─────────── */
+  function renderUpNext() {
+    const host = $("[data-upnext]");
+    if (!host) return;
+    const items = [];
+    const launchEvents = (S.launches || []).flatMap((l) => [
+      { kind: "Showflat preview", date: l.previewDate, name: l.name, meta: `${l.area} · ${l.district}`, href: "#launches", sample: l.sample },
+      { kind: "Launch day", date: l.launchDate, name: l.name, meta: `${l.area} · ${l.district}`, href: "#launches", sample: l.sample },
+    ]).filter((e) => e.date && new Date(e.date) > now).sort((a, b) => new Date(a.date) - new Date(b.date));
+    if (launchEvents[0]) items.push(launchEvents[0]);
+    const mc = upcomingClasses[0];
+    if (mc) items.push({ kind: "Masterclass", date: mc.date, name: mc.title, meta: `${fmtWeekday(mc.date)} ${fmtTime(mc.date)} · ${mc.format}`, href: "#events", sample: mc.sample });
+    if (!items.length) return;
+    host.innerHTML = items.map((e) => {
+      const d = daysUntil(e.date);
+      const when = d <= 0 ? "Today" : d === 1 ? "Tomorrow" : `In ${d} days`;
+      return `<a class="upnext-item" href="${e.href}">
+        <span class="upnext-date"><b>${fmtDay(e.date)}</b><span>${fmtMon(e.date)}</span></span>
+        <span><span class="upnext-kind">${esc(e.kind)} · ${when}</span><br>
+        <span class="upnext-name">${esc(e.name)}</span>${sample(e)}<br>
+        <span class="upnext-meta">${esc(e.meta)}</span></span>
+      </a>`;
+    }).join("");
+  }
+
+  /* ─────────── Listings ─────────── */
+  const listingFilter = { deal: "all", type: "all" };
+  function renderListings() {
+    const host = $("[data-listings]");
+    if (!host) return;
+    const list = (S.listings || []).filter((l) => (listingFilter.deal === "all" || l.deal === listingFilter.deal) && (listingFilter.type === "all" || l.type === listingFilter.type));
+    const count = $("[data-listing-count]");
+    if (count) count.textContent = `${list.length} listing${list.length === 1 ? "" : "s"} shown`;
+    if (!list.length) {
+      host.innerHTML = `<li class="empty">No listings match these filters right now. <a href="#register">Tell us what you're looking for</a> and we'll keep watch.</li>`;
+      return;
+    }
+    host.innerHTML = list.map((l) => {
+      const ico = l.type === "Landed" ? icon.home : l.type === "HDB" ? icon.block : icon.tower;
+      const media = l.image
+        ? `<img src="${esc(l.image)}" alt="${esc(l.title)} in ${esc(l.area)}" loading="lazy" width="800" height="600">`
+        : `${ico}<span class="ph-label">Photos on request</span>`;
+      return `<li class="listing reveal">
+        <div class="listing-media">${media}
+          <div class="listing-badges"><span class="badge ${l.deal === "Rent" ? "" : "badge-gold"}">For ${l.deal === "Rent" ? "rent" : "sale"}</span><span class="badge">${esc(l.type)}</span></div>
+        </div>
+        <div class="listing-body">
+          <p class="listing-loc">${esc(l.area)} · ${esc(l.district)}${sample(l)}</p>
+          <h3 class="listing-title">${esc(l.title)}</h3>
+          <p class="listing-price">${esc(l.price)}</p>
+          <ul class="listing-specs">
+            <li>${esc(l.beds)} bed</li><li>${esc(l.baths)} bath</li><li>${esc(l.size)}</li><li>${esc(l.tenure)}</li>
+          </ul>
+        </div>
+        <div class="listing-foot"><a class="btn btn-outline btn-block" href="#register" data-interest="${esc(interestValue.listing(l))}">Arrange a viewing<span class="sr-only"> — ${esc(l.title)}, ${esc(l.area)}</span></a></div>
+      </li>`;
+    }).join("");
+    observeReveals(host);
+  }
+  $$("[data-filter-group]").forEach((group) => {
+    group.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-value]");
+      if (!btn) return;
+      $$("button", group).forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      listingFilter[group.dataset.filterGroup] = btn.dataset.value;
+      renderListings();
+    });
+  });
+
+  /* ─────────── Launches ─────────── */
+  function launchStatus(l) {
+    const p = new Date(l.previewDate), la = new Date(l.launchDate);
+    if (now < p) { const d = daysUntil(p); return { state: "soon", text: d <= 1 ? "Preview opens tomorrow" : `Preview opens in ${d} days` }; }
+    if (now < la) { const d = daysUntil(la); return { state: "live", text: `Previewing now · launch in ${d} day${d === 1 ? "" : "s"}` }; }
+    return { state: "launched", text: "Launched — sales open" };
+  }
+  const levelText = { low: "Low", moderate: "Moderate", elevated: "Elevated" };
+  function renderLaunches() {
+    const host = $("[data-launches]");
+    if (!host) return;
+    const list = (S.launches || []).slice().sort((a, b) => new Date(a.launchDate) - new Date(b.launchDate));
+    host.innerHTML = list.map((l) => {
+      const st = launchStatus(l);
+      const risks = (l.risks || []).map((r) => `<li class="risk-item">
+          <div class="risk-item-head"><span>${esc(r.label)}</span><span class="risk-pill" data-level="${esc(r.level)}"><span class="risk-dots" aria-hidden="true"><i></i><i></i><i></i></span>${levelText[r.level] || esc(r.level)}<span class="sr-only"> risk</span></span></div>
+          <p>${esc(r.note)}</p></li>`).join("");
+      const ebook = l.ebookUrl
+        ? `<a class="btn btn-outline-gold" href="${esc(l.ebookUrl)}" download>${icon.download} Download the ebook<span class="sr-only"> for ${esc(l.name)} (PDF)</span></a>`
+        : `<span class="btn btn-outline-gold" aria-disabled="true">Ebook coming soon</span>`;
+      return `<li class="launch reveal">
+        <div class="launch-when">
+          <span class="launch-status" data-state="${st.state}">${esc(st.text)}</span>
+          <dl class="launch-dates">
+            <div><dt>Showflat preview</dt><dd>${fmtDate(l.previewDate)}</dd></div>
+            <div><dt>Launch date</dt><dd>${fmtDate(l.launchDate)}</dd></div>
+          </dl>
+        </div>
+        <div class="launch-body">
+          <div>
+            <h3 class="launch-name">${esc(l.name)}${sample(l)}</h3>
+            <p class="launch-loc">${esc(l.area)} · ${esc(l.district)}</p>
+          </div>
+          <ul class="launch-facts"><li>${esc(l.tenure)}</li><li>${esc(l.units)}</li><li>${esc(l.mix)}</li></ul>
+          <p class="launch-summary">${esc(l.summary)}</p>
+          <div>
+            <h4 class="sr-only">Risk markers for ${esc(l.name)}</h4>
+            <ul class="risk-grid">${risks}</ul>
+          </div>
+          <div class="launch-actions">
+            ${st.state === "launched" ? `<a class="btn btn-gold" href="#register" data-interest="${esc(interestValue.launch(l))}">Enquire about units</a>` : `<a class="btn btn-gold" href="#register" data-interest="${esc(interestValue.launch(l))}">Register for the preview<span class="sr-only"> of ${esc(l.name)}</span></a>`}
+            ${ebook}
+          </div>
+        </div>
+      </li>`;
+    }).join("");
+    observeReveals(host);
+  }
+
+  /* ─────────── Register form ─────────── */
+  const form = $("[data-register-form]");
+  function populateForm() {
+    const sel = $("[data-interest-select]");
+    const mcSel = $("[data-mc-select]");
+    const group = (label, opts) => opts.length ? `<optgroup label="${esc(label)}">${opts.map((o) => `<option>${esc(o)}</option>`).join("")}</optgroup>` : "";
+    const launches = (S.launches || []).map(interestValue.launch);
+    sel.insertAdjacentHTML("beforeend",
+      group("Showflat previews", launches) +
+      group("Listing viewings", (S.listings || []).map(interestValue.listing)) +
+      group("Masterclasses", upcomingClasses.map(interestValue.masterclass)) +
+      group("Something else", ["Selling my home", "A one-to-one planning review", "General enquiry"]));
+    mcSel.innerHTML = upcomingClasses.length
+      ? upcomingClasses.map((m) => `<option>${esc(interestValue.masterclass(m))}</option>`).join("")
+      : "<option>Next available session</option>";
+  }
+  function setInterest(value) {
+    const sel = $("[data-interest-select]");
+    if (!sel || !value) return;
+    const opt = Array.from(sel.options).find((o) => o.value === value);
+    if (opt) { sel.value = value; clearError("interest"); }
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-interest]");
+    if (!a) return;
+    setInterest(a.dataset.interest);
+    // Focus the first field after the scroll so keyboard users land in the form
+    setTimeout(() => $("#f-name")?.focus({ preventScroll: true }), reduceMotion ? 0 : 600);
+  });
+
+  const optin = $("[data-mc-optin]");
+  optin?.addEventListener("change", () => { $("[data-mc-wrap]").hidden = !optin.checked; });
+
+  function showError(name, msg) {
+    const p = $(`[data-error-for="${name}"]`);
+    const input = form.elements[name];
+    if (p) p.textContent = msg;
+    if (input && input.setAttribute) input.setAttribute("aria-invalid", "true");
+  }
+  function clearError(name) {
+    const p = $(`[data-error-for="${name}"]`);
+    const input = form?.elements[name];
+    if (p) p.textContent = "";
+    if (input && input.removeAttribute) input.removeAttribute("aria-invalid");
+  }
+  function validateField(n) {
+    const errs = validate(true).errors;
+    errs[n] ? showError(n, errs[n]) : clearError(n);
+  }
+  function validate(silent) {
+    const v = Object.fromEntries(new FormData(form).entries());
+    const errors = {};
+    if (!v.name || v.name.trim().length < 2) errors.name = "Please enter your full name.";
+    const mobile = (v.mobile || "").replace(/[\s-]/g, "").replace(/^\+?65/, "");
+    if (!/^[3689]\d{7}$/.test(mobile)) errors.mobile = "Enter an 8-digit Singapore number, e.g. 9123 4567.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email || "")) errors.email = "Enter a valid email address, e.g. name@example.com.";
+    if (!v.interest) errors.interest = "Choose what you'd like to register for.";
+    if (!v.consent) errors.consent = "Please confirm we may contact you about your enquiry.";
+    if (!silent) ["name", "mobile", "email", "interest", "consent"].forEach((n) => (errors[n] ? showError(n, errors[n]) : clearError(n)));
+    return { errors, ok: !Object.keys(errors).length, first: Object.keys(errors)[0], data: { ...v, mobile: mobile ? `+65 ${mobile}` : "" } };
+  }
+  ["name", "mobile", "email", "interest", "consent"].forEach((n) => {
+    // Re-check while typing so errors clear before blur (avoids layout jumps under the pointer)
+    const el = form?.elements[n];
+    el?.addEventListener(el.type === "checkbox" || el.tagName === "SELECT" ? "change" : "input", () => { if (el.getAttribute("aria-invalid")) validateField(n); });
+  });
+
+  function setStatus(state, html) {
+    const s = $("[data-form-status]");
+    s.dataset.state = state;
+    s.innerHTML = html;
+  }
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const { ok, first, data } = validate();
+    if (!ok) { form.elements[first]?.focus(); setStatus("error", "Please check the highlighted fields."); return; }
+    const payload = {
+      name: data.name.trim(), mobile: data.mobile, email: data.email.trim(), interest: data.interest,
+      preferredTime: data.slot, masterclass: data.masterclassOptIn ? data.masterclass : "", source: location.href,
+    };
+    const summary = [
+      `Hi ${C.brand || "team"}, I'd like to register.`,
+      `Name: ${payload.name}`, `Mobile: ${payload.mobile}`, `Email: ${payload.email}`,
+      `Interest: ${payload.interest}`, `Preferred time: ${payload.preferredTime}`,
+      payload.masterclass ? `Masterclass seat: ${payload.masterclass}` : "",
+    ].filter(Boolean).join("\n");
+    const btn = $("[data-submit]");
+
+    if (C.formEndpoint) {
+      btn.dataset.loading = "true"; btn.disabled = true; btn.textContent = "Sending…";
+      setStatus("info", "Sending your registration…");
+      try {
+        const res = await fetch(C.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(payload) });
+        if (!res.ok) throw new Error(String(res.status));
+        form.reset(); $("[data-mc-wrap]").hidden = true;
+        setStatus("success", `<strong>Thank you, ${esc(payload.name.split(" ")[0])}.</strong> We've received your registration and will confirm your slot personally.`);
+      } catch {
+        setStatus("error", "We couldn't send your registration just now. Please try again in a moment" + (C.whatsapp ? `, or <a href="https://wa.me/${esc(C.whatsapp)}?text=${encodeURIComponent(summary)}" target="_blank" rel="noopener">message us on WhatsApp</a>.` : "."));
+      } finally {
+        btn.dataset.loading = "false"; btn.disabled = false; btn.textContent = "Register my interest";
+      }
+      return;
+    }
+    if (C.whatsapp) {
+      const url = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(summary)}`;
+      const win = window.open(url, "_blank", "noopener");
+      setStatus("info", win
+        ? "We've opened WhatsApp with your details filled in. <strong>Tap send</strong> to complete your registration."
+        : `Your browser blocked the new window. <a href="${esc(url)}" target="_blank" rel="noopener">Open WhatsApp to send your registration</a>.`);
+      return;
+    }
+    if (C.email) {
+      const url = `mailto:${C.email}?subject=${encodeURIComponent("Registration: " + payload.interest)}&body=${encodeURIComponent(summary)}`;
+      location.href = url;
+      setStatus("info", `Your email app should open with the details filled in — <strong>press send</strong> to complete your registration. If nothing opened, <a href="${esc(url)}">try again</a>.`);
+      return;
+    }
+    setStatus("error", "Online registration isn't connected yet, so your details have <strong>not</strong> been sent. (Site owner: add a form endpoint, WhatsApp number or email in <code>assets/js/data.js</code>.)");
+  });
+
+  /* ─────────── Tabs (ARIA, roving tabindex) ─────────── */
+  function wireTabs(tablist, onSelect) {
+    const tabs = $$('[role="tab"]', tablist);
+    const select = (tab, focus) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !on;
+      });
+      if (focus) tab.focus();
+      onSelect && onSelect(tab);
+    };
+    tablist.addEventListener("click", (e) => { const t = e.target.closest('[role="tab"]'); if (t) select(t); });
+    tablist.addEventListener("keydown", (e) => {
+      const i = tabs.indexOf(document.activeElement);
+      if (i < 0) return;
+      let n = null;
+      if (e.key === "ArrowRight") n = (i + 1) % tabs.length;
+      if (e.key === "ArrowLeft") n = (i - 1 + tabs.length) % tabs.length;
+      if (e.key === "Home") n = 0;
+      if (e.key === "End") n = tabs.length - 1;
+      if (n !== null) { e.preventDefault(); select(tabs[n], true); }
+    });
+    return select;
+  }
+
+  /* ─────────── Masterclass schedule ─────────── */
+  function renderSchedule() {
+    const tabsHost = $("[data-month-tabs]");
+    const panelsHost = $("[data-month-panels]");
+    if (!tabsHost) return;
+    // Show from the current month onwards; sessions earlier this month stay visible as "Ended"
+    const thisMonth = monthKey(now);
+    const sessions = (S.masterclasses || []).filter((m) => monthKey(m.date) >= thisMonth).sort((a, b) => new Date(a.date) - new Date(b.date));
+    const months = [...new Set(sessions.map((m) => monthKey(m.date)))];
+    if (!months.length) {
+      panelsHost.innerHTML = `<p class="empty">The next masterclass dates are being finalised. <a href="#register">Register your interest</a> and we'll tell you first.</p>`;
+      return;
+    }
+    tabsHost.innerHTML = months.map((k, i) => {
+      const d = sessions.find((m) => monthKey(m.date) === k).date;
+      return `<button class="tab" role="tab" id="mtab-${k}" aria-controls="mpanel-${k}" aria-selected="${i === 0}" ${i ? 'tabindex="-1"' : ""}>${monthLabel(d)}</button>`;
+    }).join("");
+    panelsHost.innerHTML = months.map((k, i) => {
+      const rows = sessions.filter((m) => monthKey(m.date) === k).map((m) => {
+        const ended = new Date(m.date) < now;
+        const end = new Date(new Date(m.date).getTime() + (m.minutes || 90) * 60000);
+        return `<li class="session${ended ? " session-ended" : ""}">
+          <span class="session-date"><b>${fmtDay(m.date)}</b><span>${fmtWeekday(m.date)}</span></span>
+          <div>
+            <p class="session-topic">${esc(m.topic)}${sample(m)}</p>
+            <h3 class="session-title">${esc(m.title)}</h3>
+            <p class="session-meta">${fmtTime(m.date)} – ${fmtTime(end)} · ${esc(m.format)} · ${esc(m.venue)}</p>
+          </div>
+          <div class="session-cta">${ended
+            ? `<span class="btn btn-outline" aria-disabled="true">Session ended</span>`
+            : `<a class="btn btn-navy" href="#register" data-interest="${esc(interestValue.masterclass(m))}">Reserve a seat<span class="sr-only"> — ${esc(m.title)}</span></a>`}</div>
+        </li>`;
+      }).join("");
+      return `<div class="tab-panel" role="tabpanel" id="mpanel-${k}" aria-labelledby="mtab-${k}" tabindex="0" ${i ? "hidden" : ""}><ul class="session-list" role="list">${rows}</ul></div>`;
+    }).join("");
+    wireTabs(tabsHost);
+  }
+
+  /* ─────────── Replays ─────────── */
+  let replayTopic = "All";
+  function renderReplays() {
+    const host = $("[data-replays]");
+    const filters = $("[data-replay-filters]");
+    if (!host) return;
+    const all = (S.replays || []).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+    const topics = ["All", ...new Set(all.map((r) => r.topic))];
+    filters.innerHTML = topics.map((t) => `<button class="chip" type="button" aria-pressed="${t === replayTopic}" data-topic="${esc(t)}">${esc(t)}</button>`).join("");
+    const list = all.filter((r) => replayTopic === "All" || r.topic === replayTopic);
+    host.innerHTML = list.map((r) => {
+      const id = ytId(r.youtubeUrl);
+      const thumb = id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">` : `<span class="play">${icon.play}</span>`;
+      const link = isUrl(r.youtubeUrl)
+        ? `<a class="link-arrow" href="${esc(r.youtubeUrl)}" target="_blank" rel="noopener">Watch on YouTube ${icon.ext}<span class="sr-only"> — ${esc(r.title)} (opens in a new tab)</span></a>`
+        : `<span class="replay-pending">Replay link coming soon</span>`;
+      return `<li class="replay reveal">
+        <div class="replay-thumb">${thumb}<span class="badge topic">${esc(r.topic)}</span>${r.duration ? `<span class="duration">${esc(r.duration)}</span>` : ""}</div>
+        <div class="replay-body">
+          <p class="replay-date">Recorded ${fmtDate(r.date)}${sample(r)}</p>
+          <h4 class="replay-title">${esc(r.title)}</h4>
+          <p class="replay-summary">${esc(r.summary)}</p>
+          <div class="replay-link">${link}</div>
+        </div>
+      </li>`;
+    }).join("");
+    observeReveals(host);
+  }
+  $("[data-replay-filters]")?.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-topic]");
+    if (!b) return;
+    replayTopic = b.dataset.topic;
+    renderReplays();
+    $(`[data-replay-filters] [data-topic="${CSS.escape(replayTopic)}"]`)?.focus();
+  });
+
+  /* ─────────── Reviews ─────────── */
+  function renderReviews() {
+    const R = S.reviews || {};
+    const rating = $("[data-rating]");
+    if (rating && R.rating) {
+      rating.innerHTML = `<span class="rating-score">${Number(R.rating).toFixed(1)}</span>
+        <div>${stars(R.rating)}<p class="rating-meta">${R.count ? `${esc(R.count)} reviews on Google` : "Average rating on Google"}${sample(R)}</p></div>`;
+      rating.setAttribute("aria-label", `Rated ${R.rating} out of 5 on Google`);
+    }
+    const actions = $("[data-review-actions]");
+    actions.innerHTML = [
+      isUrl(C.googleReviewsUrl) ? `<a class="btn btn-navy" href="${esc(C.googleReviewsUrl)}" target="_blank" rel="noopener">Read all reviews on Google<span class="sr-only"> (opens in a new tab)</span></a>` : "",
+      isUrl(C.googleWriteReviewUrl) ? `<a class="btn btn-outline" href="${esc(C.googleWriteReviewUrl)}" target="_blank" rel="noopener">Leave us a review<span class="sr-only"> (opens in a new tab)</span></a>` : "",
+    ].join("") || `<p class="rating-meta">Google review links will appear here once connected.</p>`;
+    const host = $("[data-reviews]");
+    host.innerHTML = (R.items || []).map((r) => `<li class="review">
+      <div class="review-head"><span class="avatar" aria-hidden="true">${esc((r.name || "?").trim().charAt(0))}</span>
+        <div><p class="review-name">${esc(r.name)}${sample(r)}</p><p class="review-when">${esc(r.when)}</p></div></div>
+      <div role="img" aria-label="${esc(r.rating)} out of 5 stars">${stars(r.rating)}</div>
+      <p class="review-text">${esc(r.text)}</p>
+      <p class="review-source">Posted on Google</p>
+    </li>`).join("");
+  }
+
+  /* ─────────── Articles ─────────── */
+  const articleDialog = $("[data-article-dialog]");
+  function renderArticles() {
+    const ins = $("[data-insights]");
+    const list = (S.insights || []).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+    ins.innerHTML = list.map((a) => `<li class="insight">
+      <button class="insight-btn" type="button" data-open-article="${esc((S.insights || []).indexOf(a))}" aria-haspopup="dialog">
+        <span class="insight-meta"><span>${fmtDate(a.date)} · ${esc(a.readMins)} min read</span><span class="ai-badge">AI-assisted research</span>${sample(a)}</span>
+        <span class="insight-title">${esc(a.title)}</span>
+        <span class="insight-excerpt">${esc(a.excerpt)}</span>
+        <span class="insight-more">Read the article →</span>
+      </button></li>`).join("");
+    const press = $("[data-press]");
+    press.innerHTML = (S.press || []).map((p) => `<li class="press">
+      <p class="press-pub">${esc(p.publisher)}${sample(p)}</p>
+      <h3 class="press-title">${esc(p.title)}</h3>
+      <p class="replay-date">${fmtDate(p.date)}</p>
+      ${isUrl(p.url) ? `<a class="link-arrow" href="${esc(p.url)}" target="_blank" rel="noopener">Read on ${esc(p.publisher)} ${icon.ext}<span class="sr-only"> (opens in a new tab)</span></a>` : `<span class="replay-pending">Link to be added</span>`}
+    </li>`).join("") || `<li class="empty">Press coverage will appear here.</li>`;
+  }
+  function openArticle(i, opener) {
+    const a = (S.insights || [])[i];
+    if (!a || !articleDialog) return;
+    $("[data-article-body]", articleDialog).innerHTML = `
+      <p class="insight-meta"><span>${fmtDate(a.date)} · ${esc(a.topic)}</span><span class="ai-badge">AI-assisted research</span></p>
+      <h2 id="article-dialog-title">${esc(a.title)}</h2>
+      ${(a.body || []).map((p) => `<p>${esc(p)}</p>`).join("")}
+      <p class="disclosure">Drafted with our AI research agent and reviewed by the ${esc(C.brand || "")} team. General information only — not financial advice.</p>`;
+    articleDialog._opener = opener;
+    articleDialog.showModal();
+    articleDialog.querySelector(".modal-inner").scrollTop = 0;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-open-article], [data-open-insight]");
+    if (!b) return;
+    e.preventDefault();
+    openArticle(Number(b.dataset.openArticle ?? b.dataset.openInsight), b);
+  });
+  wireTabs($('#articles [role="tablist"]'));
+
+  /* ─────────── Testimonials ─────────── */
+  const videoDialog = $("[data-video-dialog]");
+  function renderTestimonials() {
+    const host = $("[data-testimonials]");
+    host.innerHTML = (S.testimonials || []).map((t, i) => {
+      const id = ytId(t.youtubeId);
+      return `<li class="video-card reveal" style="--d:${i * 0.08}s">
+        <button class="video-poster" type="button" ${id ? `data-video="${id}" aria-haspopup="dialog"` : "disabled"} aria-label="${id ? `Play video: ${esc(t.name)}, ${esc(t.context)}` : `Video for ${esc(t.name)} coming soon`}">
+          ${id ? `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">` : ""}
+          ${!id ? `<span class="video-pending tag-sample">${t.sample ? "Sample · " : ""}Video coming soon</span>` : ""}
+          <span class="play">${icon.play}</span>
+          <span class="video-caption"><span class="video-quote">“${esc(t.quote)}”</span><span class="video-who">${esc(t.name)} · ${esc(t.context)}</span></span>
+        </button>
+      </li>`;
+    }).join("");
+    observeReveals(host);
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-video]");
+    if (!b || !videoDialog) return;
+    $("[data-video-frame]", videoDialog).innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1&rel=0" title="Client testimonial video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    videoDialog._opener = b;
+    videoDialog.showModal();
+  });
+
+  /* Dialog close + cleanup (native <dialog> handles Esc and focus trapping) */
+  $$("dialog").forEach((d) => {
+    d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close-dialog]")) d.close(); });
+    d.addEventListener("close", () => {
+      const frame = $("[data-video-frame]", d);
+      if (frame) frame.innerHTML = ""; // stop playback
+      d._opener?.focus();
+    });
+  });
+
+  /* ─────────── Footer ─────────── */
+  function renderFooter() {
+    const fc = $("[data-footer-contact]");
+    const items = [
+      C.whatsapp && `<a href="https://wa.me/${esc(C.whatsapp)}" target="_blank" rel="noopener">WhatsApp the team</a>`,
+      C.email && `<a href="mailto:${esc(C.email)}">${esc(C.email)}</a>`,
+      isUrl(C.youtubeChannelUrl) && `<a href="${esc(C.youtubeChannelUrl)}" target="_blank" rel="noopener">YouTube</a>`,
+      isUrl(C.instagramUrl) && `<a href="${esc(C.instagramUrl)}" target="_blank" rel="noopener">Instagram</a>`,
+    ].filter(Boolean);
+    fc.innerHTML = `<p style="color:var(--on-navy);font-weight:600">Get in touch</p>` + (items.length ? items.join("") : `<a href="#register">Use the registration form</a>`);
+    const cea = $("[data-cea]");
+    if (cea) cea.textContent = C.ceaAgency || "CEA registration details to be added.";
+    const yr = $("[data-year]");
+    if (yr) yr.textContent = fmt(now, { year: "numeric" });
+    if (isUrl(C.youtubeChannelUrl)) {
+      const yc = $("[data-youtube-channel]");
+      yc.hidden = false;
+      yc.innerHTML = `<a class="link-arrow" href="${esc(C.youtubeChannelUrl)}" target="_blank" rel="noopener">See every replay on our YouTube channel ${icon.ext}<span class="sr-only"> (opens in a new tab)</span></a>`;
+    }
+  }
+
+  /* ─────────── Header: solid on scroll, active link, mobile menu ─────────── */
+  const header = $("[data-header]");
+  const onScroll = () => header.classList.toggle("is-solid", window.scrollY > 24);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  const navLinks = $$('.primary-nav a[href^="#"]');
+  if ("IntersectionObserver" in window) {
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        const id = en.target.id === "register" ? "launches" : en.target.id;
+        navLinks.forEach((a) => (a.getAttribute("href") === `#${id}` ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current")));
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    $$("main section[id]").forEach((s) => spy.observe(s));
+  }
+
+  const toggle = $("[data-menu-toggle]");
+  const menu = $("[data-mobile-menu]");
+  const setMenu = (open, returnFocus = true) => {
+    toggle.setAttribute("aria-expanded", String(open));
+    $(".sr-only", toggle).textContent = open ? "Close menu" : "Open menu";
+    menu.hidden = !open;
+    header.classList.toggle("is-solid", open || window.scrollY > 24);
+    document.body.style.overflow = open ? "hidden" : "";
+    if (open) $("a", menu)?.focus();
+    else if (returnFocus) toggle.focus();
+  };
+  toggle.addEventListener("click", () => setMenu(menu.hidden));
+  menu.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false, false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) setMenu(false); });
+  window.matchMedia("(min-width: 1080px)").addEventListener("change", (m) => { if (m.matches && !menu.hidden) setMenu(false, false); });
+
+  /* ─────────── Reveal on scroll ─────────── */
+  const revealer = !reduceMotion && "IntersectionObserver" in window
+    ? new IntersectionObserver((entries, obs) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-in"); obs.unobserve(en.target); } });
+      }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 })
+    : null;
+  function observeReveals(root = document) {
+    $$(".reveal:not(.is-in)", root).forEach((el, i) => {
+      if (!revealer) { el.classList.add("is-in"); return; }
+      if (!el.style.getPropertyValue("--d")) el.style.setProperty("--d", `${Math.min(i, 5) * 0.06}s`);
+      revealer.observe(el);
+    });
+  }
+
+  /* ─────────── Boot ─────────── */
+  $$(".section-head, .mission, .services, .process, .register-copy, .form-card, .reviews-summary, .risk-legend").forEach((el) => el.classList.add("reveal"));
+  renderUpNext();
+  renderListings();
+  renderLaunches();
+  populateForm();
+  renderSchedule();
+  renderReplays();
+  renderReviews();
+  renderArticles();
+  renderTestimonials();
+  renderFooter();
+  observeReveals();
+})();
+
+</script>
+</body>
+</html>
